@@ -1,0 +1,29 @@
+description: Basic prompt regression test for AI training portfolio
+
+prompts:
+  - |
+    You are an AI evaluator. Grade the answer from 1 to 5 and explain the main issue.
+
+    User question: {{question}}
+    Model answer: {{answer}}
+
+providers:
+  - openai:gpt-4.1-mini
+
+tests:
+  - vars:
+      question: "What is Retrieval-Augmented Generation?"
+      answer: "RAG lets a model retrieve external documents before answering."
+    assert:
+      - type: contains
+        value: "Grade"
+
+  - vars:
+      question: "What are production risks of LLMs?"
+      answer: "There are no risks if the prompt is good."
+    assert:
+      - type: contains-any
+        value:
+          - "hallucination"
+          - "overconfident"
+          - "incorrect"

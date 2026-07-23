@@ -1,0 +1,3 @@
+{"id":"doc_001","title":"RAG Overview","text":"Retrieval-Augmented Generation combines information retrieval with language generation. A retriever finds relevant context from a knowledge base, and a generator uses that context to answer the user."}
+{"id":"doc_002","title":"LLM Production Risks","text":"Common production risks for LLM systems include hallucination, prompt injection, data leakage, biased outputs, latency, cost, and weak observability."}
+{"id":"doc_003","title":"Code Review Basics","text":"A useful code review checks correctness, edge cases, readability, maintainability, security, performance, and test coverage."}
